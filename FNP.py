@@ -6,7 +6,7 @@ from pathlib import Path
 
 # ---------------- CONFIG ----------------
 MODEL_DIR = Path("models")
-CSV_PATH = Path(r"C:\Users\acer\OneDrive\Desktop\project final\fake_news_dataset.csv")
+CSV_PATH = Path("fake_news_dataset.csv")
 
 # ---------------- FUNCTIONS ----------------
 def clean_text(s: str) -> str:
@@ -97,3 +97,4 @@ if st.button("🔍 Predict"):
 # ---------------- FOOTER ----------------
 st.markdown("---")
 st.caption("Built with ❤️ using Streamlit & Machine Learning")
+
